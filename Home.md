@@ -8,6 +8,6 @@ Journal
 
 * To Do
 ** Game initialized; Get ball to start in random direction.
-** Get ball to increase speed with each collision.
- * get ball to move in angles when colliding with players or objects (side walls).
- * establish scoring, and reset ball.
+**Get ball to increase speed with each collision.
+Get ball to move in angles when colliding with players or objects (side walls).
+Establish scoring, and reset ball.
