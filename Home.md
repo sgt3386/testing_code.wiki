@@ -1,14 +1,14 @@
 Welcome to the testing_code wiki!
 
-Journal
+# Journal
 
-# 2020-02-09
+## 2020-02-09
 
-## Completed
+### Completed
 
 * Established base sprites, objects, room settings. Established player 1 and player 2 objects and controls. Added ball object and was able to get it to bounce and detect collisions between objects.
 
-## To Do
+### To Do
 
 * Game initialized; Get ball to start in random direction.
 * Get ball to increase speed with each collision.
