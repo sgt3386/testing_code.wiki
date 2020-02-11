@@ -11,7 +11,7 @@ Welcome to the testing_code wiki!
 ### To Do
 
 ~~* Game initialized; Get ball to start in random direction.~~
-* Get ball to increase speed with each collision.
+~~* Get ball to increase speed with each collision.~~
 * Get ball to move in angles when colliding with players or objects (side walls).
 * Establish scoring, and reset ball.
 
@@ -20,10 +20,10 @@ Welcome to the testing_code wiki!
 ### Completed
 
 * Game initialized; Get ball to start in random direction.
+* Get ball to increase speed with each collision.
 
 ### To Do
 
-* Get ball to increase speed with each collision.
 * Get ball to move in angles when colliding with players or objects (side walls).
 * Establish scoring, and reset ball.
 * Incorporate a plow design
