@@ -30,3 +30,4 @@ Welcome to the testing_code wiki!
 * Establish scoring, and reset ball.
 * Incorporate a plow design
 * Incorporate powerups, like a lower bar paddle that spawns to help.
+* [Bug] Ball moves horizontally when hit from the side of paddle.
