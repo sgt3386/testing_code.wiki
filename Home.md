@@ -31,3 +31,17 @@ Welcome to the testing_code wiki!
 * Incorporate a plow design
 * Incorporate powerups, like a lower bar paddle that spawns to help.
 * [Bug] Ball moves horizontally when hit from the side of paddle.
+
+## 2020-02-11
+
+### Completed
+
+* Establish scoring, and reset ball.
+* Added rally count with persistent max values.
+* Drawing of scoreboard incorporated.
+
+### To Do
+
+* Incorporate a plow design
+* Incorporate powerups, like a lower bar paddle that spawns to help.
+* [Bug] Ball moves horizontally when hit from the side of paddle.
