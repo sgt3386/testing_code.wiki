@@ -2,20 +2,38 @@ Welcome to the testing_code wiki!
 
 # Journal
 
-## 2020-02-09
+## 2020-02-13
 
 ### Completed
 
-* Established base sprites, objects, room settings. 
-* Established player 1 and player 2 objects and controls. 
-* Added ball object and was able to get it to bounce and detect collisions between objects.
+* 
 
 ### To Do
 
-* Game initialized; Get ball to start in random direction.
-* Get ball to increase speed with each collision.
-* Get ball to move in angles when colliding with players or objects (side walls).
+* Incorporate a plow design
+* Incorporate powerups, like a lower bar paddle that spawns to help.
+* [Bug] Ball moves horizontally when hit from the side of paddle.
+* Game Splash screen with options menu
+* Rally high score tracking
+* Incorporate game types
+ * Standard GT
+ * Increase Speed GT -infinity
+
+
+## 2020-02-11
+
+### Completed
+
 * Establish scoring, and reset ball.
+* Added rally count with persistent max values.
+* Drawing of scoreboard incorporated.
+
+### To Do
+
+* Incorporate a plow design
+* Incorporate powerups, like a lower bar paddle that spawns to help.
+* [Bug] Ball moves horizontally when hit from the side of paddle.
+
 
 ## 2020-02-10
 
@@ -32,34 +50,17 @@ Welcome to the testing_code wiki!
 * Incorporate powerups, like a lower bar paddle that spawns to help.
 * [Bug] Ball moves horizontally when hit from the side of paddle.
 
-## 2020-02-11
+## 2020-02-09
 
 ### Completed
 
+* Established base sprites, objects, room settings. 
+* Established player 1 and player 2 objects and controls. 
+* Added ball object and was able to get it to bounce and detect collisions between objects.
+
+### To Do
+
+* Game initialized; Get ball to start in random direction.
+* Get ball to increase speed with each collision.
+* Get ball to move in angles when colliding with players or objects (side walls).
 * Establish scoring, and reset ball.
-* Added rally count with persistent max values.
-* Drawing of scoreboard incorporated.
-
-### To Do
-
-* Incorporate a plow design
-* Incorporate powerups, like a lower bar paddle that spawns to help.
-* [Bug] Ball moves horizontally when hit from the side of paddle.
-
-## 2020-02-13
-
-### Completed
-
-* 
-
-### To Do
-
-* Incorporate a plow design
-* Incorporate powerups, like a lower bar paddle that spawns to help.
-* [Bug] Ball moves horizontally when hit from the side of paddle.
-* Game Splash screen with options menu
-* Rally high score tracking
-* Incorporate game types
-** Standard GT
-** Increase Speed GT -infinity
-
