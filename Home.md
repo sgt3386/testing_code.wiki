@@ -6,11 +6,10 @@ Welcome to the testing_code wiki!
 
 ### Completed
 
-* 
+* Varied angle of ball depending on paddle speed/direction at PoC
 
 ### To Do
 
-* have ball bounce either to the left or to the right, depending on location of contact on paddle.
 * Incorporate powerups, like a lower bar paddle that spawns to help.
 * [Bug] Ball moves horizontally when hit from the side of paddle.
 * Game Splash screen with options menu
