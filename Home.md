@@ -16,8 +16,8 @@ Welcome to the testing_code wiki!
 * Game Splash screen with options menu
 * Rally high score tracking
 * Incorporate game types
- * Standard GT
- * Increase Speed GT -infinity
+  * Standard GT
+  * Increase Speed GT -infinity
 
 
 ## 2020-02-11
