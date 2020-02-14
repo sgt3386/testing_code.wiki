@@ -45,3 +45,21 @@ Welcome to the testing_code wiki!
 * Incorporate a plow design
 * Incorporate powerups, like a lower bar paddle that spawns to help.
 * [Bug] Ball moves horizontally when hit from the side of paddle.
+
+## 2020-02-13
+
+### Completed
+
+* 
+
+### To Do
+
+* Incorporate a plow design
+* Incorporate powerups, like a lower bar paddle that spawns to help.
+* [Bug] Ball moves horizontally when hit from the side of paddle.
+* Game Splash screen with options menu
+* Rally high score tracking
+* Incorporate game types
+** Standard GT
+** Increase Speed GT -infinity
+
