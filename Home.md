@@ -10,7 +10,7 @@ Welcome to the testing_code wiki!
 
 ### To Do
 
-* Incorporate a plow design
+* have ball bounce either to the left or to the right, depending on location of contact on paddle.
 * Incorporate powerups, like a lower bar paddle that spawns to help.
 * [Bug] Ball moves horizontally when hit from the side of paddle.
 * Game Splash screen with options menu
@@ -18,7 +18,7 @@ Welcome to the testing_code wiki!
 * Incorporate game types
   * Standard GT
   * Increase Speed GT -infinity
-
+* Incorporate a plow design
 
 ## 2020-02-11
 
