@@ -22,6 +22,7 @@ Welcome to the testing_code wiki!
   * Standard GT
   * Increase Speed GT -infinity
 * Incorporate a plow design
+* Incorporate ball catching/launching
 
 
 ## 2020-02-13
