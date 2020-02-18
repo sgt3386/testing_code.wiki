@@ -2,6 +2,28 @@ Welcome to the testing_code wiki!
 
 # Journal
 
+## 2020-02-17
+
+### Completed
+
+* Added color to scoreboard text
+* Changed color of field elements
+* Experimenting with ball blur, implemented
+* [Bug] Fixed rapid rally counting when ball is stuck to panel
+* Decided on ball sticking to paddle to stay
+
+### To Do
+
+* Incorporate powerups, like a lower bar paddle that spawns to help.
+* [Bug] Ball moves horizontally when hit from the side of paddle.
+* Game Splash screen with options menu
+* Rally high score tracking, perm
+* Incorporate game types
+  * Standard GT
+  * Increase Speed GT -infinity
+* Incorporate a plow design
+
+
 ## 2020-02-13
 
 ### Completed
@@ -13,7 +35,7 @@ Welcome to the testing_code wiki!
 * Incorporate powerups, like a lower bar paddle that spawns to help.
 * [Bug] Ball moves horizontally when hit from the side of paddle.
 * Game Splash screen with options menu
-* Rally high score tracking
+* Rally high score tracking, perm
 * Incorporate game types
   * Standard GT
   * Increase Speed GT -infinity
