@@ -8,6 +8,7 @@ Welcome to the testing_code wiki!
 
 * Game Splash screen with options menu.
 * Game reset after max score of 10 by any player.
+* Added sounds like bgm and ping.
 
 ### To Do
 
