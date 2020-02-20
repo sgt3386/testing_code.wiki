@@ -12,6 +12,7 @@ Welcome to the testing_code wiki!
 * Implemented game initialization Ads, prior to title.
 * Added developer tag to title.
 * Display winner on title after a single game has been played.
+* Removed previous Ball Blur (may add later)
 
 ### To Do
 
