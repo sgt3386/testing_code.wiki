@@ -11,6 +11,7 @@ Welcome to the testing_code wiki!
 * Added sounds like bgm and ping.
 * Implemented game initialization Ads, prior to title.
 * Added developer tag to title.
+* Display winner on title after a single game has been played.
 
 ### To Do
 
