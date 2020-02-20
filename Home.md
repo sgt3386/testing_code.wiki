@@ -1,6 +1,25 @@
 Welcome to the testing_code wiki!
 
-# Journal
+#Journal
+
+## 2020-02-19
+
+### Completed
+
+* Game Splash screen with options menu.
+* Game reset after max score of 10 by any player.
+
+### To Do
+
+* Incorporate powerups, like a lower bar paddle that spawns to help.
+* [Bug] Ball moves horizontally when hit from the side of paddle.
+* Rally high score tracking, perm
+* Incorporate game types
+  * Standard GT
+  * Increase Speed GT -infinity
+* Incorporate a plow design
+* Incorporate ball catching/launching
+
 
 ## 2020-02-17
 
