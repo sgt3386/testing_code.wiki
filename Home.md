@@ -12,7 +12,6 @@ Welcome to the testing_code wiki!
 * Implemented game initialization Ads, prior to title.
 * Added developer tag to title.
 * Display winner on title after a single game has been played.
-* Removed previous Ball Blur (may add later)
 
 ### To Do
 
@@ -35,6 +34,7 @@ Welcome to the testing_code wiki!
 * Experimenting with ball blur, implemented
 * [Bug] Fixed rapid rally counting when ball is stuck to panel
 * Decided on ball sticking to paddle to stay
+* Removed previous Ball Blur (may add later)
 
 ### To Do
 
